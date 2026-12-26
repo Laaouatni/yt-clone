@@ -1,5 +1,6 @@
 
 # yt-clone
+![Repository views](https://visitor-badge.laobi.icu/badge?page_id=Laaouatni/yt-clone)
 
 https://laaouatni.github.io/yt-clone/
 
